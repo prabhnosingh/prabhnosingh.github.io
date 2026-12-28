@@ -43,12 +43,12 @@
 	<link rel="stylesheet" type="text/css" href="assets/styles/style.css" />
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.8.0/css/all.min.css">
 <style>
-    /* Agentic Stock Picker README Popup */
-    html:has(#stock-readme[open]) {
+    /* Shared project README preview */
+    html:has(#project-readme[open]) {
         overflow: hidden;
     }
 
-    #stock-readme {
+    #project-readme {
         width: min(900px, 94vw);
         max-height: 86vh;
         max-height: 86dvh;
@@ -59,31 +59,31 @@
         color: inherit;
     }
 
-    #stock-readme[open] {
+    #project-readme[open] {
         display: flex;
         flex-direction: column;
     }
 
-    #stock-readme::backdrop {
+    #project-readme::backdrop {
         background: rgba(0, 0, 0, .65);
     }
 
-    #stock-readme a {
+    #project-readme a {
         color: inherit;
         text-decoration: underline;
     }
 
-    #stock-readme button {
+    #project-readme button {
         background: transparent;
         color: inherit;
         border: 0;
     }
 
-    #stock-readme button:focus-visible {
+    #project-readme button:focus-visible {
         outline: 2px solid currentColor;
     }
 
-    #stock-readme article {
+    #project-readme article {
         padding: 0 5% 1.5rem;
         overflow: auto;
         overscroll-behavior: contain;
@@ -91,29 +91,69 @@
         font: 1rem/1.6 system-ui, sans-serif;
     }
 
-    #stock-readme h1 {
+    #project-readme h1 {
         font-size: 2rem;
     }
 
-    #stock-readme h2 {
+    #project-readme h2 {
         font-size: 1.4rem;
         margin-top: 1.5rem;
     }
 
-    #stock-readme :is(h1, h2) {
+    #project-readme :is(h1, h2) {
         border-bottom: 1px solid #8885;
         padding-bottom: .4em;
     }
 
-    #stock-readme :is(code, pre) {
+    #project-readme :is(code, pre) {
         background: #8882;
         color: inherit;
         border-radius: 6px;
         padding: .15em .35em;
     }
 
-    #stock-readme pre {
+    #project-readme pre {
         padding: 1em;
+    }
+
+    #project-readme h3 {
+        font-size: 1.2rem;
+        margin-top: 1.25rem;
+    }
+
+    #project-readme article img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        border-radius: 6px;
+    }
+
+    #project-readme table {
+        margin-bottom: 1rem;
+        width: 100%;
+        font-size: .93em;
+    }
+
+    #project-readme :is(th, td) {
+        border: 1px solid #8885;
+        padding: .4em .65em;
+        vertical-align: top;
+        overflow-wrap: normal;
+        hyphens: auto;
+    }
+
+    #project-readme th {
+        background: #8882;
+    }
+
+    #project-readme blockquote {
+        padding-left: 1rem;
+        border-left: 4px solid #8885;
+    }
+
+    #project-readme summary {
+        cursor: pointer;
+        margin: .5rem 0;
     }
 </style>
 </head>
@@ -409,14 +449,14 @@
 
 									<!-- Item 1.1 -->
 									<figure class="gallery-grid__item ai-ml-development">
-<a id="stock-preview" class="gallery-grid__image-wrap"
-    href="https://github.com/prabhnosingh/agentic-stock-picker#readme"
-    target="_blank" rel="noopener" aria-haspopup="dialog">
-    <img class="gallery-grid__image cover lazyload"
-        src="assets/img/agentic-stock-picker-logo.png"
-        alt="Preview the Agentic Stock Picker README" />
-</a>
-<figcaption class="gallery-grid__caption">										<figcaption class="gallery-grid__caption">
+										<a id="stock-preview" class="gallery-grid__image-wrap"
+											href="https://github.com/prabhnosingh/agentic-stock-picker#readme"
+											target="_blank" rel="noopener" aria-haspopup="dialog">
+											<img class="gallery-grid__image cover lazyload"
+												src="assets/img/agentic-stock-picker-logo.png"
+												alt="Preview the Agentic Stock Picker README" />
+										</a>
+										<figcaption class="gallery-grid__caption">
 											<h4 class="title title--h6 gallery-grid__title">Agentic Stock Picker <a
 													target="_blank"
 													href="https://github.com/prabhnosingh/agentic-stock-picker">&nbsp;
@@ -428,10 +468,13 @@
 
 									<!-- Item 1.2 -->
 									<figure class="gallery-grid__item ai-ml-development">
-										<div class="gallery-grid__image-wrap">
+										<a class="gallery-grid__image-wrap"
+											href="https://github.com/prabhnosingh/agentic-software-factory#readme"
+											target="_blank" rel="noopener" aria-haspopup="dialog">
 											<img class="gallery-grid__image cover lazyload"
-												src="assets/img/agentic-software-factory-logo.png" data-zoom alt="" />
-										</div>
+												src="assets/img/agentic-software-factory-logo.png"
+												alt="Preview the Agentic Software Factory README" />
+										</a>
 										<figcaption class="gallery-grid__caption">
 											<h4 class="title title--h6 gallery-grid__title">Agentic Software Factory <a
 													target="_blank"
@@ -443,10 +486,13 @@
 
 									<!-- Item 1.3 -->
 									<figure class="gallery-grid__item ai-ml-development">
-										<div class="gallery-grid__image-wrap">
+										<a class="gallery-grid__image-wrap"
+											href="https://github.com/prabhnosingh/used-car-price-prediction#readme"
+											target="_blank" rel="noopener" aria-haspopup="dialog">
 											<img class="gallery-grid__image cover lazyload"
-												src="assets/img/jpg/used_car.png" data-zoom alt="" />
-										</div>
+												src="assets/img/jpg/used_car.png"
+												alt="Preview the Used Car Price Prediction README" />
+										</a>
 										<figcaption class="gallery-grid__caption">
 											<h4 class="title title--h6 gallery-grid__title">Used Car prediction <a
 													target="_blank"
@@ -458,10 +504,13 @@
 
 									<!-- Item 1.4 -->
 									<figure class="gallery-grid__item ai-ml-development">
-										<div class="gallery-grid__image-wrap">
+										<a class="gallery-grid__image-wrap"
+											href="https://github.com/prabhnosingh/deep-research#readme"
+											target="_blank" rel="noopener" aria-haspopup="dialog">
 											<img class="gallery-grid__image cover lazyload"
-												src="assets/img/deep-research-logo.png" data-zoom alt="" />
-										</div>
+												src="assets/img/deep-research-logo.png"
+												alt="Preview the Deep Research README" />
+										</a>
 										<figcaption class="gallery-grid__caption">
 											<h4 class="title title--h6 gallery-grid__title">Deep Research<a
 													target="_blank"
@@ -473,10 +522,13 @@
 
 									<!-- Item 1.5 -->
 									<figure class="gallery-grid__item ai-ml-development">
-										<div class="gallery-grid__image-wrap">
+										<a class="gallery-grid__image-wrap"
+											href="https://github.com/prabhnosingh/career-conversations-chatbot#readme"
+											target="_blank" rel="noopener" aria-haspopup="dialog">
 											<img class="gallery-grid__image cover lazyload"
-												src="assets/img/career-conversations-04-pocket-assistant.webp" data-zoom alt="" />
-										</div>
+												src="assets/img/career-conversations-04-pocket-assistant.webp"
+												alt="Preview the Career Conversation AI Chatbot README" />
+										</a>
 										<figcaption class="gallery-grid__caption">
 											<h4 class="title title--h6 gallery-grid__title">Career Conversation AI Chatbot <a
 													target="_blank"
@@ -489,11 +541,13 @@
 
 									<!-- Item 2 -->
 									<figure class="gallery-grid__item web-app-development">
-										<div class="gallery-grid__image-wrap">
+										<a class="gallery-grid__image-wrap"
+											href="https://github.com/prabhnosingh/BankingApp#readme"
+											target="_blank" rel="noopener" aria-haspopup="dialog">
 											<img class="gallery-grid__image cover lazyload"
-												src="assets/img/jpg/Banking app.jpeg" data-zoom alt="" />
-
-										</div>
+												src="assets/img/jpg/Banking app.jpeg"
+												alt="Preview the Easy Pay Banking Web App README" />
+										</a>
 										<figcaption class="gallery-grid__caption">
 											<h4 class="title title--h6 gallery-grid__title">Easy Pay Banking Web App <a
 													target="_blank"
@@ -507,11 +561,13 @@
 
 									<!-- Item 3 -->
 									<figure class="gallery-grid__item web-app-development">
-										<div class="gallery-grid__image-wrap">
-
+										<a class="gallery-grid__image-wrap"
+											href="https://github.com/prabhnosingh/Be_Aware#readme"
+											target="_blank" rel="noopener" aria-haspopup="dialog">
 											<img class="gallery-grid__image cover lazyload"
-												src="assets/img/jpg/BeAware welcome page.png" data-zoom alt="" />
-										</div>
+												src="assets/img/jpg/BeAware welcome page.png"
+												alt="Preview the BeAware-Deaf Assistant README" />
+										</a>
 										<figcaption class="gallery-grid__caption">
 											<h4 class="title title--h6 gallery-grid__title">BeAware-Deaf Assistan <a
 													target="_blank"
@@ -524,10 +580,13 @@
 
 									</figure><!-- Item 4 -->
 									<figure class="gallery-grid__item api-development">
-										<div class="gallery-grid__image-wrap">
+										<a class="gallery-grid__image-wrap"
+											href="https://github.com/prabhnosingh/bike_store#readme"
+											target="_blank" rel="noopener" aria-haspopup="dialog">
 											<img class="gallery-grid__image cover lazyload"
-												src="assets/img/jpg/bike-store-ss.png" data-zoom alt="" />
-										</div>
+												src="assets/img/jpg/bike-store-ss.png"
+												alt="Preview the Bike Store Web API README" />
+										</a>
 										<figcaption class="gallery-grid__caption">
 											<h4 class="title title--h6 gallery-grid__title">Bike Store Web API <a
 													target="_blank"
@@ -538,6 +597,7 @@
 									</figure>
 
 									<!-- Item 5 -->
+									<!--
 									<figure class="gallery-grid__item web-app-development">
 										<div class="gallery-grid__image-wrap">
 											<img class="gallery-grid__image cover lazyload"
@@ -548,6 +608,7 @@
 											<span class="gallery-grid__category">Web App Development</span>
 										</figcaption>
 									</figure>
+									-->
 
 
 
@@ -1000,80 +1061,150 @@
 		});
 	</script>
 
-	<!-- Agentic Stock Picker README Popup -->
-<dialog id="stock-readme" aria-label="Agentic Stock Picker README" closedby="any">
-    <form method="dialog" class="d-flex justify-content-between align-items-center p-3">
-        <a href="https://github.com/prabhnosingh/agentic-stock-picker#readme"
-           target="_blank" rel="noopener">View on GitHub</a>
-        <button autofocus>Close</button>
-    </form>
-    <article tabindex="0"></article>
-</dialog>
+	<!-- Shared project README preview -->
+	<dialog id="project-readme" aria-label="Project README" closedby="any">
+		<form method="dialog" class="d-flex justify-content-between align-items-center p-3">
+			<a target="_blank" rel="noopener noreferrer">View on GitHub</a>
+			<button autofocus>Close</button>
+		</form>
+		<article tabindex="0"></article>
+	</dialog>
 
-<script type="module">
-    const link = document.getElementById("stock-preview");
-    const dialog = document.getElementById("stock-readme");
-    const preview = dialog.querySelector("article");
-    let requested = false;
+	<script type="module">
+		const dialog = document.getElementById("project-readme");
+		const github = dialog.querySelector("form a");
+		const preview = dialog.querySelector("article");
+		const readmes = new Map();
+		const tags = new Set(
+			"h1 h2 h3 h4 h5 h6 p ul ol li pre code strong em br hr blockquote del table thead tbody tr th td details summary".split(" ")
+		);
 
-    // Preserve this README's formatting without importing external attributes.
-    const tags = new Set(
-        "h1 h2 h3 h4 h5 h6 p ul ol li pre code strong em br hr blockquote".split(" ")
-    );
+		// Rebuild the formatted content without copying remote scripts, styles or event handlers.
+		function renderReadme(html, repo) {
+			const template = document.createElement("template");
+			template.innerHTML = html;
+			const source = template.content.querySelector("article");
+			if (!source) throw new Error("Missing README");
 
-    function copyContent(node) {
-        if (node.nodeType === Node.TEXT_NODE) return node.data;
+			const base = "https://github.com" + repo;
+			const headings = new Map();
+			source.querySelectorAll("script, style, svg, .js-render-enrichment-loader").forEach(el => el.remove());
 
-        const copy = tags.has(node.localName)
-            ? document.createElement(node.localName)
-            : document.createDocumentFragment();
+			// GitHub's API provides Mermaid source, while the repository page renders the diagram.
+			for (const diagram of source.querySelectorAll('section[data-type="mermaid"]')) {
+				const heading = diagram.previousElementSibling?.querySelector("a.anchor");
+				const link = document.createElement("a");
+				link.href = base + (heading?.getAttribute("href") || "#readme");
+				link.textContent = "View diagram on GitHub";
+				const details = document.createElement("details");
+				const summary = document.createElement("summary");
+				summary.textContent = "Diagram source";
+				details.append(summary, ...diagram.childNodes);
+				diagram.replaceWith(link, details);
+			}
 
-        copy.append(...Array.from(node.childNodes, copyContent));
-        return copy;
-    }
+			function copyContent(node) {
+				if (node.nodeType === Node.TEXT_NODE) return node.data;
+				if (node.nodeType !== Node.ELEMENT_NODE) return "";
 
-    link.addEventListener("click", async event => {
-        if (!dialog.showModal || event.ctrlKey || event.metaKey ||
-            event.shiftKey || event.altKey) return;
+				const tag = node.localName;
+				let copy = document.createDocumentFragment();
+				if (tags.has(tag)) {
+					copy = document.createElement(tag);
+					if (/^h[1-6]$/.test(tag)) {
+						const anchor = node.parentElement.querySelector("a.anchor");
+						if (anchor) headings.set(anchor.getAttribute("href"), copy);
+					}
+				} else if (tag === "a" && !node.classList.contains("anchor")) {
+					const href = node.getAttribute("href");
+					const url = safeURL(href, base + "/blob/HEAD/");
+					if (url) {
+						copy = document.createElement("a");
+						copy.href = href.startsWith("#") ? base + href : url.href;
+						copy.target = "_blank";
+						copy.rel = "noopener noreferrer";
+						if (href.startsWith("#")) {
+							copy.addEventListener("click", event => {
+								const heading = headings.get(href);
+								if (!heading || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+								event.preventDefault();
+								heading.scrollIntoView({ block: "start" });
+							});
+						}
+					}
+				} else if (tag === "img") {
+					const url = safeURL(node.getAttribute("src"), "https://raw.githubusercontent.com" + repo + "/HEAD/");
+					if (!url) return node.alt;
+					copy = document.createElement("img");
+					copy.alt = node.alt;
+					copy.loading = "lazy";
+					copy.referrerPolicy = "no-referrer";
+					copy.src = url.href;
+					return copy;
+				}
 
-        event.preventDefault();
-        dialog.showModal();
-        preview.scrollTop = 0;
+				copy.append(...Array.from(node.childNodes, copyContent));
+				return copy;
+			}
 
-        // Reuse the README until the page is refreshed.
-        if (requested) return;
+			const content = document.createElement("div");
+			content.append(copyContent(source));
+			return content;
+		}
 
-        requested = true;
-        preview.textContent = "Loading README…";
+		function safeURL(value, base) {
+			if (!value) return null;
+			try {
+				const url = new URL(value, base);
+				return url.protocol === "https:" ? url : null;
+			} catch {
+				return null;
+			}
+		}
 
-        try {
-            const response = await fetch(
-                "https://api.github.com/repos/prabhnosingh/agentic-stock-picker/readme",
-                {
-                    headers: {
-                        Accept: "application/vnd.github.html+json"
-                    }
-                }
-            );
+		async function loadReadme(repo) {
+			const response = await fetch("https://api.github.com/repos" + repo + "/readme", {
+				headers: { Accept: "application/vnd.github.html+json" },
+				signal: AbortSignal.timeout?.(15000)
+			});
+			if (!response.ok) throw new Error("README request failed: " + response.status);
+			return renderReadme(await response.text(), repo);
+		}
 
-            if (!response.ok) throw new Error(response.status);
+		async function openReadme(event) {
+			if (!dialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+			event.preventDefault();
 
-            const template = document.createElement("template");
-            template.innerHTML = await response.text();
+			const link = event.currentTarget;
+			const repo = link.pathname;
+			github.href = link.href;
+			dialog.setAttribute("aria-label", link.querySelector("img").alt);
+			preview.textContent = "Loading README…";
+			dialog.showModal();
+			preview.scrollTop = 0;
 
-            const article = template.content.querySelector("article");
+			// Share pending requests and cache successful previews per repository.
+			if (!readmes.has(repo)) {
+				readmes.set(repo, loadReadme(repo).catch(error => {
+					readmes.delete(repo);
+					throw error;
+				}));
+			}
 
-            if (!article) throw new Error("Missing README");
+			try {
+				const content = await readmes.get(repo);
+				// A different project may have opened while this request was in flight.
+				if (dialog.open && github.href === link.href) preview.replaceChildren(content);
+			} catch {
+				if (dialog.open && github.href === link.href) {
+					preview.textContent = "Preview unavailable. Use the GitHub link above or reopen to retry.";
+				}
+			}
+		}
 
-            preview.replaceChildren(copyContent(article));
-
-        } catch {
-            requested = false;
-            preview.textContent =
-                "Preview unavailable. Use the GitHub link above or reopen to retry.";
-        }
-    });
-</script>
+		document.querySelectorAll("#projects-tab a.gallery-grid__image-wrap[aria-haspopup='dialog']")
+			.forEach(link => link.addEventListener("click", openReadme));
+	</script>
 
 </body>
 
